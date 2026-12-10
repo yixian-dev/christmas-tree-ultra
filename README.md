@@ -8,7 +8,9 @@
 *An Immersive Interactive Christmas Experience*
 
 *以粒子为笔，以星河为幕，将圣诞浪漫藏进代码。*
-
+<a href="https://yixian-dev.github.io/christmas-tree-ultra/">
+  <img src="./preview.png" width="100%" alt="Christmas Tree Ultra Preview">
+</a>
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white)
